@@ -1,6 +1,7 @@
 AI-Powered Interview Assistant
 A React-based interview platform that provides an automated interview experience for candidates and a dashboard for interviewers to review candidate performance.
 
+Live DEMO: https://ai-interview-assistant-tau-two.vercel.app/
 
 🚀 Features
 Interviewee Tab
